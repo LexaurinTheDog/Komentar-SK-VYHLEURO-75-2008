@@ -344,7 +344,7 @@ Odsek 2 sa týka výpočtu preddavkov pre preddavkové obdobie rokov 2009 a 2010
 
 Smer zaokrúhľovania v odseku 2 nie je náhodný. Základ dane zvyšuje daňovú povinnosť, preto sa zaokrúhľuje nadol; zápočet zahraničnej dane, bonus a zrazená daň daňovú povinnosť znižujú, preto sa zaokrúhľujú nahor. Každý čiastkový krok tak pôsobí v prospech daňovníka, čo je v súlade s princípom neutrality a ochrany daňových subjektov pri prechode na euro. Z textu vyplýva, že sa prepočítavajú jednotlivé vstupy, nie až výsledný preddavok; výsledný preddavok sa potom vypočíta už z eurových hodnôt.
 
-Príklad: Daňovník podal priznanie za rok 2008 v korunách. Pre výpočet preddavkov na rok 2009/2010 prepočíta základ dane a zaokrúhli ho nadol, zatiaľ čo zápočet dane zaplatenej v zahraničí prepočíta a zaokrúhli nahor; z takto získaných eurových údajov určí výšku preddavkov.
+Príklad: Daňovník podal priznanie za rok 2008 v korunách. Pre výpočet preddavkov v preddavkovom období rokov 2009 a 2010 prepočíta základ dane a zaokrúhli ho nadol, zatiaľ čo zápočet dane zaplatenej v zahraničí prepočíta a zaokrúhli nahor; z takto získaných eurových údajov určí výšku preddavkov.
 
 ### § 9
 
